@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --mevo-bg: #F7F5FA;
+    --mevo-surface: #FFFFFF;
+    --mevo-plum: #251A30;
+    --mevo-plum-elevated: #31233F;
+    --mevo-violet: #7350B5;
+    --mevo-violet-light: #A985E6;
+    --mevo-border: #E5DFF0;
+    --mevo-text: #1B1324;
+    --mevo-muted: #655975;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--mevo-bg);
+    color: var(--mevo-text);
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Manrope', sans-serif;
+  }
+
+  code, pre, .font-mono, .tabular-nums {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom React Flow Mevo refinement */
+.react-flow__controls {
+  box-shadow: 0 1px 3px rgba(37, 26, 48, 0.08);
+  border: 1px solid #E5DFF0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #FFFFFF;
+  border-bottom: 1px solid #EFEBF7;
+  color: #251A30;
+}
+
+.react-flow__controls-button:hover {
+  background: #F7F5FA;
+}
+
+.react-flow__minimap {
+  border: 1px solid #E5DFF0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6CCE8;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8A7D9;
+}
